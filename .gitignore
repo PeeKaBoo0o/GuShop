@@ -1,0 +1,21 @@
+# Ignore thư mục môi trường ảo
+venv/
+.env
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Database SQLite mặc định của Django
+*.sqlite3
+
+# Các file log
+*.log
+
+# Các thư mục và file hệ thống (macOS, VSCode)
+.DS_Store
+.vscode/
+
+# File biên dịch Python
+*.pyc
+*.pyo
